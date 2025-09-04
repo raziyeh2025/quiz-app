@@ -1,0 +1,128 @@
+ body {
+
+        background: wheat;
+        font-size: 18px;
+    }
+
+    #div-main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 30px;
+        margin-top: 100px;
+        border: 1px solid rgb(219, 193, 126);
+        padding: 25px;
+        padding-top: 3px;
+        background: white;
+        box-shadow: 5px 6px 5px 0 gray;
+    }
+
+    #div-ques {
+        font-size: 22px;
+        align-self: flex-start;
+        margin-bottom: 20px;
+
+    }
+
+    #div-btns {
+        display: flex;
+        width: 80%;
+    }
+
+    button {
+        flex: 1;
+        padding: 10px;
+        margin: 10px;
+        border-radius: 3px;
+        border: 1px solid rgba(174, 6, 68, 0.133);
+        box-shadow: 1px 2px 1px 0 rgb(170, 167, 167);
+        font-size: 18px;
+
+    }
+
+    button:hover {
+        background: rgba(239, 155, 207, 0.733);
+        border: 1px solid rgba(174, 6, 68, 0.133);
+
+    }
+
+    #div-options {
+        display: flex;
+        flex-direction: column;
+        align-self: flex-start;
+
+    }
+
+
+    .div-opt {
+        margin-bottom: 10px;
+        padding: 5px;
+        border: 1px solid rgba(174, 6, 68, 0.133);
+        background: rgba(241, 234, 238, 0.733);
+        border-radius: 3px;
+        box-shadow: 0px 2px 0px 0 rgb(152, 148, 148);
+
+
+    }
+
+    .div-opt:hover {
+        margin-bottom: 10px;
+        padding: 5px;
+        border: 1px solid #a252;
+        background: rgba(239, 155, 207, 0.733);
+        border-radius: 3px;
+    }
+
+    @keyframes right-answer {
+        10% {
+            background: rgb(56, 201, 56);
+        }
+
+        100% {
+            background: rgba(241, 234, 238, 0.733);
+        }
+    }
+
+    @keyframes wrong-answer {
+        10% {
+            background: rgb(242, 3, 3);
+        }
+
+        100% {
+            background: rgba(241, 234, 238, 0.733);
+        }
+    }
+
+    .correct {
+        animation-name: right-answer;
+        animation-duration: 600ms;
+        animation-iteration-count: 1;
+    }
+
+    .incorrect {
+        animation-name: wrong-answer;
+        animation-duration: 600ms;
+        animation-iteration-count: 1;
+    }
+
+    #div-head {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        background: rgb(245, 239, 226);
+        padding: 10px;
+        border-radius: 3px;
+        margin-bottom: 10px;
+        font-size: large;
+        box-shadow: 1px 2px 1px 0 gray;
+    }
+
+    #timer,
+    #score {
+        flex: 1;
+    }
+    #div-result {
+        margin-top: 10px;
+        color: blue;
+        font-size: 20px;
+    }
